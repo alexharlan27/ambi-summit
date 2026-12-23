@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ambi": {
+      "type": "http",
+      "url": "https://www.summitresume.com/api/summit/mcp"
+    }
+  }
+}

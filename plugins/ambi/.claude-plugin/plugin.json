@@ -1,0 +1,19 @@
+{
+  "name": "ambi",
+  "displayName": "Ambi",
+  "version": "1.0.0",
+  "description": "Ambi, your Summit Resume career agent: tailored resumes, cover letters, career walking decks, networking messages, LinkedIn profile updates, interview prep, and your job and networking trackers, in Summit Resume's formats",
+  "author": {
+    "name": "Summit Resume",
+    "url": "https://www.summitresume.com"
+  },
+  "homepage": "https://www.summitresume.com",
+  "repository": "https://github.com/alexharlan27/ambi-summit",
+  "keywords": [
+    "resume",
+    "career",
+    "cover letter",
+    "networking",
+    "interview"
+  ]
+}
